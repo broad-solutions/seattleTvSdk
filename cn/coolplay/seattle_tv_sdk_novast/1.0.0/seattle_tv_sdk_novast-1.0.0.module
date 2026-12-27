@@ -1,0 +1,201 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cn.coolplay",
+    "module": "seattle_tv_sdk_novast",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-ui",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer-hls",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "2.2.1"
+          }
+        },
+        {
+          "group": "io.github.goooler.mmkv",
+          "module": "mmkv",
+          "version": {
+            "requires": "2.2.3"
+          }
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.23"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "seattle_tv_sdk_novast-1.0.0.aar",
+          "url": "seattle_tv_sdk_novast-1.0.0.aar",
+          "size": 86101,
+          "sha512": "529e7017bead2928d8c6b031199db7ae0922fe9f14c17865ba681c7959a8c996229477338ff0db6d5036b770665b1c5fc29a8d401b462238824ff2d2423c1f1d",
+          "sha256": "e2f5007de2739bfb371410c214498ca1f224467c425720bc4472afeee4928e0b",
+          "sha1": "b2d8136bd41524edf5c6d6d2255a5c759f0ee9b7",
+          "md5": "1a1b0a0d97e07fc855d81d014cd9f4e2"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.15.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-ui",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer-hls",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "2.2.1"
+          }
+        },
+        {
+          "group": "io.github.goooler.mmkv",
+          "module": "mmkv",
+          "version": {
+            "requires": "2.2.3"
+          }
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.23"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "seattle_tv_sdk_novast-1.0.0.aar",
+          "url": "seattle_tv_sdk_novast-1.0.0.aar",
+          "size": 86101,
+          "sha512": "529e7017bead2928d8c6b031199db7ae0922fe9f14c17865ba681c7959a8c996229477338ff0db6d5036b770665b1c5fc29a8d401b462238824ff2d2423c1f1d",
+          "sha256": "e2f5007de2739bfb371410c214498ca1f224467c425720bc4472afeee4928e0b",
+          "sha1": "b2d8136bd41524edf5c6d6d2255a5c759f0ee9b7",
+          "md5": "1a1b0a0d97e07fc855d81d014cd9f4e2"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "seattle_tv_sdk_novast-1.0.0-sources.jar",
+          "url": "seattle_tv_sdk_novast-1.0.0-sources.jar",
+          "size": 52333,
+          "sha512": "333ddbf856de5d9e9efb5d1a8ea2eb5ba3070fb59101fa09501f837319ae3fc32ddbec1663db73896cab95379c7d03a91063dd20dc8aec5d29ca920af5f7d4c3",
+          "sha256": "d3e31e690526e9aadae08dbac5984f31ac13d158f172fe1ed8d1e814d174a594",
+          "sha1": "390d9e6d6842aba2706b494daee9a932ce60723d",
+          "md5": "a65068226bb03dea5f4a25377cd9cdd7"
+        }
+      ]
+    }
+  ]
+}
